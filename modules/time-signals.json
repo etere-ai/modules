@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "id": "time-signals",
+  "name": {"en": "TIME SIGNALS", "it": "SEGNALI ORARI", "es": "SEÑALES HORARIAS"},
+  "author": "Etere.AI",
+  "version": "1.0",
+  "summary": {"en": "The stations that beat the seconds for the whole world. Hearing one tells you at once if a band is open.", "it": "Le stazioni che battono i secondi per tutto il mondo. Sentirne una dice subito se la banda è aperta.", "es": "Las estaciones que marcan los segundos para todo el mundo. Oír una dice enseguida si la banda está abierta."},
+  "pages": [
+    {"title": {"en": "SHORT WAVE", "it": "ONDE CORTE", "es": "ONDA CORTA"}, "rows": [
+      {"name": "BPM", "khz": 2500, "mode": "am", "note": {"en": "Pucheng, China", "it": "Pucheng, Cina", "es": "Pucheng, China"}, "utc": ["07:30-01:00"]},
+      {"name": "WWV", "khz": 2500, "mode": "am", "note": {"en": "Colorado, USA", "it": "Colorado, USA", "es": "Colorado, EE. UU."}},
+      {"name": "WWVH", "khz": 2500, "mode": "am", "note": {"en": "Hawaii, USA", "it": "Hawaii, USA", "es": "Hawái, EE. UU."}},
+      {"name": "RWM", "khz": 4996, "mode": "cw", "note": {"en": "Moscow, Russia", "it": "Mosca, Russia", "es": "Moscú, Rusia"}},
+      {"name": "WWV", "khz": 5000, "mode": "am", "note": {"en": "Colorado, USA", "it": "Colorado, USA", "es": "Colorado, EE. UU."}},
+      {"name": "WWVH", "khz": 5000, "mode": "am", "note": {"en": "Hawaii, USA", "it": "Hawaii, USA", "es": "Hawái, EE. UU."}},
+      {"name": "BPM", "khz": 5000, "mode": "am", "note": {"en": "Pucheng, China", "it": "Pucheng, Cina", "es": "Pucheng, China"}},
+      {"name": "HLA", "khz": 5000, "mode": "am", "note": {"en": "Daejeon, South Korea", "it": "Daejeon, Corea del Sud", "es": "Daejeon, Corea del Sur"}},
+      {"name": "RWM", "khz": 9996, "mode": "cw", "note": {"en": "Moscow, Russia", "it": "Mosca, Russia", "es": "Moscú, Rusia"}},
+      {"name": "WWV", "khz": 10000, "mode": "am", "note": {"en": "Colorado, USA", "it": "Colorado, USA", "es": "Colorado, EE. UU."}},
+      {"name": "WWVH", "khz": 10000, "mode": "am", "note": {"en": "Hawaii, USA", "it": "Hawaii, USA", "es": "Hawái, EE. UU."}},
+      {"name": "BPM", "khz": 10000, "mode": "am", "note": {"en": "Pucheng, China", "it": "Pucheng, Cina", "es": "Pucheng, China"}},
+      {"name": "RWM", "khz": 14996, "mode": "cw", "note": {"en": "Moscow, Russia", "it": "Mosca, Russia", "es": "Moscú, Rusia"}},
+      {"name": "WWV", "khz": 15000, "mode": "am", "note": {"en": "Colorado, USA", "it": "Colorado, USA", "es": "Colorado, EE. UU."}},
+      {"name": "WWVH", "khz": 15000, "mode": "am", "note": {"en": "Hawaii, USA", "it": "Hawaii, USA", "es": "Hawái, EE. UU."}},
+      {"name": "BPM", "khz": 15000, "mode": "am", "note": {"en": "Pucheng, China", "it": "Pucheng, Cina", "es": "Pucheng, China"}, "utc": ["01:00-09:00"]},
+      {"name": "WWV", "khz": 20000, "mode": "am", "note": {"en": "Colorado, USA", "it": "Colorado, USA", "es": "Colorado, EE. UU."}},
+      {"name": "MIKES", "khz": 25000, "mode": "am", "note": {"en": "Espoo, Finland", "it": "Espoo, Finlandia", "es": "Espoo, Finlandia"}}
+    ]},
+    {"title": {"en": "LONG WAVE", "it": "ONDE LUNGHE", "es": "ONDA LARGA"}, "rows": [
+      {"name": "JJY", "khz": 40, "mode": "cw", "note": {"en": "Fukushima, Japan", "it": "Fukushima, Giappone", "es": "Fukushima, Japón"}},
+      {"name": "MSF", "khz": 60, "mode": "cw", "note": {"en": "Anthorn, United Kingdom", "it": "Anthorn, Regno Unito", "es": "Anthorn, Reino Unido"}},
+      {"name": "JJY", "khz": 60, "mode": "cw", "note": {"en": "Saga, Japan", "it": "Saga, Giappone", "es": "Saga, Japón"}},
+      {"name": "DCF77", "khz": 77.5, "mode": "cw", "note": {"en": "Mainflingen, Germany", "it": "Mainflingen, Germania", "es": "Mainflingen, Alemania"}}
+    ]}
+  ]
+}

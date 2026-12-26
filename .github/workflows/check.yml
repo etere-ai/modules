@@ -1,0 +1,20 @@
+name: check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Every module is right, and has the name of its file
+        run: |
+          node check.mjs template.json
+          for f in modules/*.json; do
+            echo "$f"
+            out=$(node check.mjs "$f") || { echo "$out"; exit 1; }
+            echo "$out"
+            [[ "$out" == "ok: $(basename "$f" .json) "* ]] || { echo "the file must be called modules/<id>.json"; exit 1; }
+          done

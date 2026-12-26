@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "id": "digital-calling",
+  "name": {"en": "DIGITAL MODES", "it": "MODI DIGITALI", "es": "MODOS DIGITALES"},
+  "author": "Etere.AI",
+  "version": "1.0",
+  "summary": {"en": "Where FT8, FT4 and WSPR gather on every shortwave band. Tune, then switch on the decoder.", "it": "Dove si trovano FT8, FT4 e WSPR su ogni banda delle onde corte. Sintonizza e accendi il decoder.", "es": "Dónde están FT8, FT4 y WSPR en cada banda de onda corta. Sintoniza y enciende el decodificador."},
+  "pages": [
+    {"title": "FT8", "rows": [
+      {"name": "FT8 160 m", "khz": 1840, "mode": "usb"},
+      {"name": "FT8 80 m", "khz": 3573, "mode": "usb"},
+      {"name": "FT8 40 m", "khz": 7074, "mode": "usb"},
+      {"name": "FT8 30 m", "khz": 10136, "mode": "usb"},
+      {"name": "FT8 20 m", "khz": 14074, "mode": "usb"},
+      {"name": "FT8 17 m", "khz": 18100, "mode": "usb"},
+      {"name": "FT8 15 m", "khz": 21074, "mode": "usb"},
+      {"name": "FT8 12 m", "khz": 24915, "mode": "usb"},
+      {"name": "FT8 10 m", "khz": 28074, "mode": "usb"}
+    ]},
+    {"title": "FT4", "rows": [
+      {"name": "FT4 80 m", "khz": 3575, "mode": "usb"},
+      {"name": "FT4 40 m", "khz": 7047.5, "mode": "usb"},
+      {"name": "FT4 30 m", "khz": 10140, "mode": "usb"},
+      {"name": "FT4 20 m", "khz": 14080, "mode": "usb"},
+      {"name": "FT4 17 m", "khz": 18104, "mode": "usb"},
+      {"name": "FT4 15 m", "khz": 21140, "mode": "usb"},
+      {"name": "FT4 12 m", "khz": 24919, "mode": "usb"},
+      {"name": "FT4 10 m", "khz": 28180, "mode": "usb"}
+    ]},
+    {"title": "WSPR", "rows": [
+      {"name": "WSPR 160 m", "khz": 1836.6, "mode": "usb"},
+      {"name": "WSPR 80 m", "khz": 3568.6, "mode": "usb"},
+      {"name": "WSPR 40 m", "khz": 7038.6, "mode": "usb"},
+      {"name": "WSPR 30 m", "khz": 10138.7, "mode": "usb"},
+      {"name": "WSPR 20 m", "khz": 14095.6, "mode": "usb"},
+      {"name": "WSPR 17 m", "khz": 18104.6, "mode": "usb"},
+      {"name": "WSPR 15 m", "khz": 21094.6, "mode": "usb"},
+      {"name": "WSPR 12 m", "khz": 24924.6, "mode": "usb"},
+      {"name": "WSPR 10 m", "khz": 28124.6, "mode": "usb"}
+    ]}
+  ]
+}

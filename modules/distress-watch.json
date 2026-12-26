@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "id": "distress-watch",
+  "name": {"en": "DISTRESS WATCH", "it": "ASCOLTO SOCCORSO", "es": "ESCUCHA SOCORRO"},
+  "author": "Etere.AI",
+  "version": "1.0",
+  "summary": {"en": "Distress channels of ships and emergency centres of radio amateurs. To listen only, never to call for help.", "it": "I canali di soccorso delle navi e i centri di emergenza dei radioamatori. Solo ascolto, mai per chiedere aiuto.", "es": "Canales de socorro de barcos y centros de emergencia de radioaficionados. Solo escucha, nunca para pedir ayuda."},
+  "pages": [
+    {"title": {"en": "SEA, VOICE", "it": "MARE, VOCE", "es": "MAR, VOZ"}, "rows": [
+      {"name": {"en": "Distress, voice", "it": "Soccorso, voce", "es": "Socorro, voz"}, "khz": 2182, "mode": "usb"},
+      {"name": {"en": "Distress, voice", "it": "Soccorso, voce", "es": "Socorro, voz"}, "khz": 4125, "mode": "usb"},
+      {"name": {"en": "Distress, voice", "it": "Soccorso, voce", "es": "Socorro, voz"}, "khz": 6215, "mode": "usb"},
+      {"name": {"en": "Distress, voice", "it": "Soccorso, voce", "es": "Socorro, voz"}, "khz": 8291, "mode": "usb"},
+      {"name": {"en": "Distress, voice", "it": "Soccorso, voce", "es": "Socorro, voz"}, "khz": 12290, "mode": "usb"},
+      {"name": {"en": "Distress, voice", "it": "Soccorso, voce", "es": "Socorro, voz"}, "khz": 16420, "mode": "usb"}
+    ]},
+    {"title": {"en": "SEA, DSC", "it": "MARE, DSC", "es": "MAR, DSC"}, "rows": [
+      {"name": {"en": "Distress, DSC", "it": "Soccorso, DSC", "es": "Socorro, DSC"}, "khz": 2187.5, "mode": "usb"},
+      {"name": {"en": "Distress, DSC", "it": "Soccorso, DSC", "es": "Socorro, DSC"}, "khz": 4207.5, "mode": "usb"},
+      {"name": {"en": "Distress, DSC", "it": "Soccorso, DSC", "es": "Socorro, DSC"}, "khz": 6312, "mode": "usb"},
+      {"name": {"en": "Distress, DSC", "it": "Soccorso, DSC", "es": "Socorro, DSC"}, "khz": 8414.5, "mode": "usb"},
+      {"name": {"en": "Distress, DSC", "it": "Soccorso, DSC", "es": "Socorro, DSC"}, "khz": 12577, "mode": "usb"},
+      {"name": {"en": "Distress, DSC", "it": "Soccorso, DSC", "es": "Socorro, DSC"}, "khz": 16804.5, "mode": "usb"}
+    ]},
+    {"title": {"en": "AMATEURS", "it": "RADIOAMATORI", "es": "AFICIONADOS"}, "rows": [
+      {"name": {"en": "Ham emergency centre", "it": "Emergenza radioamatori", "es": "Emergencia radioaficionados"}, "khz": 3760, "mode": "lsb", "note": {"en": "Europe, Africa, Middle East", "it": "Europa, Africa, Medio Oriente", "es": "Europa, África, Oriente Medio"}},
+      {"name": {"en": "Ham emergency centre", "it": "Emergenza radioamatori", "es": "Emergencia radioaficionados"}, "khz": 7110, "mode": "lsb", "note": {"en": "Europe, Africa, Middle East", "it": "Europa, Africa, Medio Oriente", "es": "Europa, África, Oriente Medio"}},
+      {"name": {"en": "Ham emergency centre", "it": "Emergenza radioamatori", "es": "Emergencia radioaficionados"}, "khz": 14300, "mode": "usb", "note": {"en": "Worldwide", "it": "Tutto il mondo", "es": "Todo el mundo"}},
+      {"name": {"en": "Ham emergency centre", "it": "Emergenza radioamatori", "es": "Emergencia radioaficionados"}, "khz": 18160, "mode": "usb", "note": {"en": "Worldwide", "it": "Tutto il mondo", "es": "Todo el mundo"}},
+      {"name": {"en": "Ham emergency centre", "it": "Emergenza radioamatori", "es": "Emergencia radioaficionados"}, "khz": 21360, "mode": "usb", "note": {"en": "Worldwide", "it": "Tutto il mondo", "es": "Todo el mundo"}}
+    ]}
+  ]
+}

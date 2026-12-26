@@ -1,0 +1,45 @@
+// A module for the rack of Etere.AI. Comments like this one are allowed.
+// Try it on the radio: Modules > Marketplace… > Open a file. It is read again every time you save.
+{
+  // The version of this format. Leave it as it is.
+  "format": 1,
+
+  // The module's own name in addresses: small letters, digits and hyphens. It never changes.
+  "id": "my-module",
+
+  // What is printed on the front, 20 characters at most.
+  // Any text can be one string, or one for each language: "en" is the one used when a language is missing.
+  "name": { "en": "MY MODULE", "it": "IL MIO MODULO", "es": "MI MÓDULO" },
+
+  // You: a name, a callsign or a nickname, 40 characters at most.
+  "author": "N0CALL",
+
+  // Raise it every time you send a change: who has the module gets the new one by itself.
+  "version": "1.0",
+
+  // One or two sentences on what it is for, 160 characters at most.
+  "summary": "Three examples: a frequency, a station with a timetable, and a turn that comes round.",
+
+  // Up to 8 pages, each with a key on the right of the module. With one page there are no keys.
+  "pages": [
+    {
+      // 14 characters at most.
+      "title": "EXAMPLES",
+
+      // Up to 60 rows a page. A touch on a row tunes the radio there.
+      "rows": [
+        // The least a row needs: what it is and where, in kHz.
+        // mode: usb, lsb, am, sam, fm or cw. Without it the radio picks the usual one.
+        { "name": "FT8, 20 metres", "khz": 14074, "mode": "usb" },
+
+        // note: a few words at the end of the row, 60 characters at most.
+        // utc: when it is on the air. Outside those hours the row is paler. It may go past midnight.
+        { "name": "BPM", "khz": 2500, "mode": "am", "note": "Pucheng, China", "utc": ["07:30-01:00"] },
+
+        // A turn: every 180 seconds, starting at second 130 of the cycle, for 10 seconds.
+        // The cycle is counted from midnight UTC, and "every" must divide a day (86400 seconds).
+        { "name": "OH2B", "khz": 14100, "mode": "cw", "note": "Finland", "every": 180, "from": 130, "for": 10 },
+      ],
+    },
+  ],
+}
