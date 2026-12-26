@@ -1,3 +1,5 @@
+<p align="center"><a href="https://etereai.com/marketplace/"><img src="https://raw.githubusercontent.com/etere-ai/modules/main/docs/banner.png" alt="Modules for your radio: one file, no programming"></a></p>
+
 # Modules for Etere.AI
 
 Free add-ons for [Etere.AI](https://etereai.com), the shortwave radio for the Mac. Each one is a single file that says
