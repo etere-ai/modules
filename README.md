@@ -1,45 +1,98 @@
-<p align="center"><a href="https://etereai.com/marketplace/"><img src="https://raw.githubusercontent.com/etere-ai/modules/main/docs/banner.png" alt="Modules for your radio: one file, no programming"></a></p>
+<p align="center"><a href="https://etereai.com/modules/community/"><img src="https://raw.githubusercontent.com/etere-ai/modules/main/docs/banner.png" alt="Modules for your radio: one file, no programming"></a></p>
 
-# Modules for Etere.AI
+<h1 align="center">Community modules for Etere.AI</h1>
 
-Free add-ons for [Etere.AI](https://etereai.com), the shortwave radio for the Mac. Each one is a single file that says
-what to show on the front of the module and where each row tunes the radio. These are the modules of the
-[marketplace](https://etereai.com/marketplace/), in beta until 26 January 2027.
+<p align="center">
+  <a href="https://github.com/etere-ai/modules/actions/workflows/check.yml"><img src="https://github.com/etere-ai/modules/actions/workflows/check.yml/badge.svg" alt="check"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-e58a2e" alt="MIT licence"></a>
+  <a href="https://etereai.com/modules/community/"><img src="https://img.shields.io/badge/status-beta-3f7d4e" alt="beta"></a>
+</p>
 
-| Module | What it does |
-|---|---|
-| [TIME SIGNALS](modules/time-signals.json) | The stations that beat the seconds for the whole world. Hearing one tells you at once if a band is open. |
-| [DX BEACONS](modules/ncdxf-beacons.json) | Eighteen beacons around the world take turns every ten seconds. The one on the air now is lit. |
-| [DIGITAL MODES](modules/digital-calling.json) | Where FT8, FT4 and WSPR gather on every shortwave band. Tune, then switch on the decoder. |
-| [DISTRESS WATCH](modules/distress-watch.json) | Distress channels of ships and emergency centres of radio amateurs. To listen only, never to call for help. |
+<p align="center">
+  <a href="#the-modules">The modules</a> · <a href="#make-one">Make one</a> · <a href="#send-it-in-three-steps">Send it</a> · <a href="#looking-for-contributors">Looking for contributors</a> · <a href="#what-you-earn">What you earn</a> · <a href="#what-a-module-can-and-cannot-do">Limits</a>
+</p>
 
-They are added from Etere.AI 3.3 for the Mac, which is not out yet: **Modules > Marketplace…**, in the menu bar.
+[Etere.AI](https://etereai.com) is a shortwave radio for the Mac. A module is a unit you mount on it, with its own glass,
+keys and lamps. **You make one by writing a single file: no programming.** You say what to show and where to tune, and the
+app draws it with the same metal as ours.
+
+## The modules
+
+### [DX BEACONS](modules/ncdxf-beacons.json)
+
+Eighteen beacons around the world take turns every ten seconds. The one on the air now is lit.
+
+<a href="https://etereai.com/modules/community/ncdxf-beacons/"><img src="docs/ncdxf-beacons.webp" alt="DX BEACONS, as the app draws it"></a>
+
+### [TIME SIGNALS](modules/time-signals.json)
+
+The stations that beat the seconds for the whole world. Hearing one tells you at once if a band is open.
+
+<a href="https://etereai.com/modules/community/time-signals/"><img src="docs/time-signals.webp" alt="TIME SIGNALS, as the app draws it"></a>
+
+### [DIGITAL MODES](modules/digital-calling.json)
+
+Where FT8, FT4 and WSPR gather on every shortwave band. Tune, then switch on the decoder.
+
+<a href="https://etereai.com/modules/community/digital-calling/"><img src="docs/digital-calling.webp" alt="DIGITAL MODES, as the app draws it"></a>
+
+### [DISTRESS WATCH](modules/distress-watch.json)
+
+Distress channels of ships and emergency centres of radio amateurs. To listen only, never to call for help.
+
+<a href="https://etereai.com/modules/community/distress-watch/"><img src="docs/distress-watch.webp" alt="DISTRESS WATCH, as the app draws it"></a>
+
+They are added from Etere.AI 3.3 for the Mac, which is **not out yet**: **Modules > Community modules…**, in the menu bar.
+This is a beta, until 26 January 2027.
 
 ## Make one
 
-1. Copy [`template.json`](template.json) and change it. There is no code to write: the file explains itself line by line.
-2. In Etere.AI open **Modules > Marketplace… > Open a file**. The module goes on the radio, and follows the file every
-   time you save it. If something is wrong the window says what and where.
-3. Without that version you can still check the file, with Node.js 18 or later:
+Copy [`template.json`](template.json) and change it: it explains itself line by line. Choose the instrument on the front
+with `look`:
+
+| `look` | What you get |
+|---|---|
+| `map` | 🗺️ The world with day and night, and who is transmitting now |
+| `clock` | 🕐 A station clock in UTC beside the table |
+| `bands` | 🎛️ A key with its lamp for each band, and the time left of the transmission going on |
+| `dial` | 📻 The tuning scale of an old receiver, with its needle |
+| `list` | 📋 A table of stations |
+
+With Etere.AI 3.3 open **Modules > Community modules… > Open a file**: the module goes on the radio and follows the file every time
+you save it. Without it you can check the file with Node.js 18 or later:
 
 ```
 node check.mjs my-module.json
 ```
 
-## Send it
+## Send it in three steps
 
-Two ways, the same result:
+1. **Check it.** `check.mjs`, or the page below, tells you what is wrong and where.
+2. **Send it**, one way or the other:
+   - 🌐 paste it at **[etereai.com/modules/community/submit](https://etereai.com/modules/community/submit/)**;
+   - 🔀 or open a **pull request** that adds `modules/<id>.json`. The file has the name of the module's `id`, and the check runs by itself.
+3. **We answer.** We look at whether the frequencies are right (tell us where they come from), whether the words are clear,
+   and whether it does something the others do not. Then it is published with your name on it.
 
-- paste it at [etereai.com/marketplace/submit](https://etereai.com/marketplace/submit/);
-- or open a pull request that adds `modules/<id>.json`. The file name is the `id` of the module, and the check runs by itself.
+Either way you accept the [conditions](https://etereai.com/modules/community/submit/#terms).
 
-Either way you accept the [terms](https://etereai.com/marketplace/submit/#terms). Tell us where the frequencies come from.
-We look at whether they are right, whether the words are clear, and whether it does something the others do not.
+## Looking for contributors
+
+Do you know a band, a net, a service, the stations in your language? That is what we need, more than code.
+
+- 🙋 Pick one of the [modules we would like to have](https://github.com/etere-ai/modules/issues?q=is%3Aissue+is%3Aopen+label%3A%22module+wanted%22).
+- 💬 Ask or propose something in the [Discussions](https://github.com/etere-ai/modules/discussions).
+- ✏️ Found a wrong frequency? Open an [issue](https://github.com/etere-ai/modules/issues/new), with where the right one comes from.
+
+## What you earn
+
+During the beta every module is free and nobody is paid. When paid modules open, 70% of what remains after taxes and the
+store's commission goes to the author and 30% to us, with a separate contract: the [details and an example](https://etereai.com/modules/community/submit/#money).
 
 ## What a module can and cannot do
 
-- It can list frequencies, say when they are on the air, light the one whose turn it is, and tune the radio.
-- It cannot transmit, run code, read anything about the listener or connect to the internet.
+- ✅ List frequencies, say when they are on the air, light the one whose turn it is, tune the radio.
+- ⛔ Transmit, run code, read anything about the listener, connect to the internet.
 
 ## Licence
 

@@ -5,6 +5,7 @@
   "author": "Etere.AI",
   "version": "1.0",
   "summary": {"en": "Distress channels of ships and emergency centres of radio amateurs. To listen only, never to call for help.", "it": "I canali di soccorso delle navi e i centri di emergenza dei radioamatori. Solo ascolto, mai per chiedere aiuto.", "es": "Canales de socorro de barcos y centros de emergencia de radioaficionados. Solo escucha, nunca para pedir ayuda."},
+  "look": "dial",
   "pages": [
     {"title": {"en": "SEA, VOICE", "it": "MARE, VOCE", "es": "MAR, VOZ"}, "rows": [
       {"name": {"en": "Distress, voice", "it": "Soccorso, voce", "es": "Socorro, voz"}, "khz": 2182, "mode": "usb"},

@@ -1,4 +1,4 @@
-// What a module of the marketplace may say, checked the same way in four places: here when the site is built, on the
+// What a community module may say, checked the same way in four places: here when the site is built, on the
 // page where one is sent, in api/contact.mjs when it arrives, and by its author (github.com/etere-ai/modules has a copy).
 // The app has the same rules in Etere/Market/MarketModule.swift.
 
@@ -25,6 +25,7 @@ export function plain(text) {
 }
 
 const MODES = ["usb", "lsb", "am", "sam", "fm", "cw"];
+const LOOKS = ["list", "map", "clock", "bands", "dial"];
 const whole = (x, low, high) => Number.isInteger(x) && x >= low && x <= high;
 const size = (x) => [...x].length;
 const words = (x, most) => {
@@ -48,11 +49,14 @@ export function fault(m) {
   if (typeof m.author !== "string" || !m.author || size(m.author) > 40) return "author: 1 to 40 characters";
   if (typeof m.version !== "string" || !/^\d{1,4}(\.\d{1,4}){0,2}$/.test(m.version)) return 'version: like "1.0"';
   if (!words(m.summary, 160)) return "summary: 1 to 160 characters";
-  if (m.price !== undefined && m.price !== 0) return "price: only 0 during the beta";
+  if (m.price !== undefined && m.price !== 0) return "price: only 0 for now";
+  if (m.look !== undefined && !LOOKS.includes(m.look)) return "look: list, map, clock, bands or dial";
   if (!Array.isArray(m.pages) || !whole(m.pages.length, 1, 8)) return "pages: 1 to 8";
   for (const [p, page] of m.pages.entries()) {
     if (!words(page?.title, 14)) return `pages[${p}].title: 1 to 14 characters`;
     if (!Array.isArray(page.rows) || !whole(page.rows.length, 1, 60)) return `pages[${p}].rows: 1 to 60`;
+    if (page.cycle !== undefined && !(typeof page.cycle === "number" && page.cycle >= 2 && page.cycle <= 3600 && Number.isInteger(86_400 / page.cycle))) return `pages[${p}].cycle: seconds that divide a day`;
+    if (m.look === "bands" && page.rows.length > 12) return `pages[${p}].rows: 12 at most with look bands`;
     for (const [r, row] of page.rows.entries()) {
       const here = `pages[${p}].rows[${r}]`;
       if (!words(row?.name, 40)) return `${here}.name: 1 to 40 characters`;
@@ -60,6 +64,8 @@ export function fault(m) {
       if (typeof row.khz !== "number" || !(row.khz >= 10 && row.khz <= 2_000_000)) return `${here}.khz: 10 to 2000000`;
       if (row.mode !== undefined && !MODES.includes(String(row.mode).toLowerCase())) return `${here}.mode: usb, lsb, am, sam, fm or cw`;
       if (row.utc !== undefined && !(Array.isArray(row.utc) && row.utc.length && row.utc.every((x) => typeof x === "string" && span(x)))) return `${here}.utc: like ["07:30-22:00"]`;
+      if (row.at !== undefined && !(Array.isArray(row.at) && row.at.length === 2 && row.at.every(Number.isFinite) && Math.abs(row.at[0]) <= 90 && Math.abs(row.at[1]) <= 180)) return `${here}.at: [latitude, longitude]`;
+      if (m.look === "map" && !row.at) return `${here}.at: look map needs [latitude, longitude]`;
       if (row.every !== undefined) {
         if (!whole(row.every, 2, 86_400) || 86_400 % row.every) return `${here}.every: seconds that divide a day`;
         if (row.from !== undefined && !whole(row.from, 0, row.every - 1)) return `${here}.from: 0 to every`;
