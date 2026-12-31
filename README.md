@@ -86,8 +86,8 @@ Do you know a band, a net, a service, the stations in your language? That is wha
 
 ## What you earn
 
-During the beta every module is free and nobody is paid. When paid modules open, 70% of what remains after taxes and the
-store's commission goes to the author and 30% to us, with a separate contract: the [details and an example](https://etereai.com/modules/community/submit/#money).
+Publishing a free module costs nothing. To sell one there is Etere.AI Dev: 99 € a year, and of what remains after taxes and the store's
+commission 70% goes to the author and 30% to us. In the beta sales are not open and nobody pays: the [details and an example](https://etereai.com/modules/community/submit/#money).
 
 ## What a module can and cannot do
 
