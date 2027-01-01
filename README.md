@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="#the-modules">The modules</a> · <a href="#make-one">Make one</a> · <a href="#send-it-in-three-steps">Send it</a> · <a href="#looking-for-contributors">Looking for contributors</a> · <a href="#what-you-earn">What you earn</a> · <a href="#what-a-module-can-and-cannot-do">Limits</a>
+  <a href="#the-modules">The modules</a> · <a href="#make-one">Make one</a> · <a href="#send-it-in-three-steps">Send it</a> · <a href="#looking-for-contributors">Looking for contributors</a> · <a href="#what-a-module-can-and-cannot-do">Limits</a>
 </p>
 
 [Etere.AI](https://etereai.com) is a shortwave radio for the Mac. A module is a unit you mount on it, with its own glass,
@@ -84,10 +84,9 @@ Do you know a band, a net, a service, the stations in your language? That is wha
 - 💬 Ask or propose something in the [Discussions](https://github.com/etere-ai/modules/discussions).
 - ✏️ Found a wrong frequency? Open an [issue](https://github.com/etere-ai/modules/issues/new), with where the right one comes from.
 
-## What you earn
+## Free, both ways
 
-Publishing a free module costs nothing. To sell one there is Etere.AI Dev: 99 € a year, and of what remains after taxes and the store's
-commission 70% goes to the author and 30% to us. In the beta sales are not open and nobody pays: the [details and an example](https://etereai.com/modules/community/submit/#money).
+Publishing a module costs nothing, and neither does using it.
 
 ## What a module can and cannot do
 
